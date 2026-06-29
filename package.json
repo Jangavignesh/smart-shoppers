@@ -1,0 +1,32 @@
+{
+  "name": "flashai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "apify-client": "^2.22.3",
+    "axios": "^1.14.0",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.2",
+    "firebase-admin": "^13.7.0",
+    "google-search-results-nodejs": "^2.1.0",
+    "helmet": "^8.1.0",
+    "p-limit": "^3.1.0",
+    "puppeteer-core": "^24.40.0",
+    "resend": "^6.10.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1",
+    "user-agents": "^2.1.21"
+  }
+}
